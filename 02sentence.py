@@ -1,0 +1,6 @@
+text = input("Enter a sentence:").strip()
+print("total characters:",len(text))
+word = text.split()
+print("total words:",len(word))
+print("Uppercase:",text.upper())
+print("Reversed:",text[::-1])
